@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "serviceConfiguration": {
+    "apiName": "cloudchatbot",
+    "serviceName": "AppSync",
+    "defaultAuthType": {
+      "mode": "AMAZON_COGNITO_USER_POOLS",
+      "cognitoUserPoolId": "authcloudchatbote1078864"
+    },
+    "conflictResolution": {},
+    "additionalAuthTypes": []
+  }
+}

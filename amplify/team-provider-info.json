@@ -1,0 +1,26 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-cloudchatbot-dev-9b4a2-authRole",
+      "UnauthRoleArn": "arn:aws:iam::420717140929:role/amplify-cloudchatbot-dev-9b4a2-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::420717140929:role/amplify-cloudchatbot-dev-9b4a2-authRole",
+      "Region": "ap-south-1",
+      "DeploymentBucketName": "amplify-cloudchatbot-dev-9b4a2-deployment",
+      "UnauthRoleName": "amplify-cloudchatbot-dev-9b4a2-unauthRole",
+      "StackName": "amplify-cloudchatbot-dev-9b4a2",
+      "StackId": "arn:aws:cloudformation:ap-south-1:420717140929:stack/amplify-cloudchatbot-dev-9b4a2/78001710-9984-11f0-bd0c-02bedb1dcf61",
+      "AmplifyAppId": "d2ri00lfuwdljz"
+    },
+    "categories": {
+      "auth": {
+        "cloudchatbote1078864": {}
+      },
+      "api": {
+        "cloudchatbot": {}
+      },
+      "hosting": {
+        "S3AndCloudFront": {}
+      }
+    }
+  }
+}
